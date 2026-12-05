@@ -8,7 +8,6 @@ and absolute value, along with string manipulation techniques.
 ## Files Included
 basic_scripts.py: Scripts for practicing basic variables,
 arithmetic operations, and simple if-else conditions.
-इसे डालकर बस सेव कर दें। शुभ रात्रि!
 
 
 * **math_operations.py**: Scripts for practicing basic math concepts.
